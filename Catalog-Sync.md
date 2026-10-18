@@ -5,9 +5,9 @@ the provider routes in line with what the partners actually carry. It is a separ
 the server, so a sync that pulls tens of thousands of rows never competes with a game launch for
 database connections.
 
-Source: [crates/app/src/bin/sync.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/app/src/bin/sync.rs),
-[crates/engine/src/sync.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/engine/src/sync.rs),
-[crates/store/src/provider_connect.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/store/src/provider_connect.rs).
+Source: [crates/app/src/bin/sync.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/app/src/bin/sync.rs),
+[crates/engine/src/sync.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/engine/src/sync.rs),
+[crates/store/src/provider_connect.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/store/src/provider_connect.rs).
 
 ## Running it
 

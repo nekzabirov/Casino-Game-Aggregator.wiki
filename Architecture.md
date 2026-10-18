@@ -1,7 +1,7 @@
 # Architecture
 
 This page is a summary. The full design notes, with the reasoning behind each decision, are in
-[ARCHITECTURE.md](https://github.com/nekzabirov/gamehub/blob/main/ARCHITECTURE.md), and the code's
+[ARCHITECTURE.md](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/ARCHITECTURE.md), and the code's
 module docs (`//!`) carry the rest.
 
 ## The two jobs of the hub
@@ -177,7 +177,7 @@ Money is `BIGINT` nano everywhere; times are `TIMESTAMPTZ` UTC. Redis holds only
 as a session: tokens, vendor session ids, locks, nonces, rollback markers. Losing Redis breaks open
 sessions; it does not touch a booked leg.
 
-The schema is in [migrations/](https://github.com/nekzabirov/gamehub/tree/main/migrations).
+The schema is in [migrations/](https://github.com/nekzabirov/Casino-Game-Aggregator/tree/main/migrations).
 
 ## What is deliberately not here
 

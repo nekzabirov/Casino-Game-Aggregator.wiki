@@ -4,8 +4,8 @@ The `rtp` binary recalculates the **observed** return to player of each casino g
 the hub actually moved, and stores it on the game. Operators receive it as `Game.rtp` in
 `ListCasino`.
 
-Source: [crates/app/src/bin/rtp.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/app/src/bin/rtp.rs),
-[crates/store/src/rtp.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/store/src/rtp.rs).
+Source: [crates/app/src/bin/rtp.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/app/src/bin/rtp.rs),
+[crates/store/src/rtp.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/store/src/rtp.rs).
 
 ## What it computes
 

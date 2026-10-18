@@ -2,7 +2,7 @@
 
 A **partner** is a vendor account: one row in `partners`. Its `integration` column picks the code
 that speaks the vendor's protocol - one crate under
-[crates/partners/](https://github.com/nekzabirov/gamehub/tree/main/crates/partners). Several rows
+[crates/partners/](https://github.com/nekzabirov/Casino-Game-Aggregator/tree/main/crates/partners). Several rows
 can share one integration (two accounts of the same vendor), each with its own `config` and its own
 callback address `/webhook/<identity>`.
 
@@ -154,7 +154,7 @@ Any partner can additionally restrict callbacks to an IP allowlist with the `all
 - Freebets through the vendor's `create-freebet` API; a bet placed with a freebet arrives as a
   zero-amount stake.
 - Always HTTP 200 with a `code` in the body; codes are listed in
-  [docs/ERRORS.md](https://github.com/nekzabirov/gamehub/blob/main/docs/ERRORS.md).
+  [docs/ERRORS.md](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/docs/ERRORS.md).
 
 ## Building with fewer integrations
 

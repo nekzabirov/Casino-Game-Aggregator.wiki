@@ -10,7 +10,7 @@ the same pull request as the code it describes.
 ## Toolchain
 
 - **Rust 1.88**, pinned in
-  [rust-toolchain.toml](https://github.com/nekzabirov/gamehub/blob/main/rust-toolchain.toml)
+  [rust-toolchain.toml](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/rust-toolchain.toml)
   together with `rustfmt` and `clippy`. `rustup` installs it on first use. Edition 2021.
 - **`protoc`** on `PATH`. The `currency` and `wallet` crates compile their protos with the system
   `protoc` in their `build.rs`; the `api` crate uses a bundled one from `protoc-bin-vendored`
@@ -28,7 +28,7 @@ cargo test --workspace --locked
 ```
 
 These are the checks CI runs
-([.github/workflows/ci.yml](https://github.com/nekzabirov/gamehub/blob/main/.github/workflows/ci.yml)),
+([.github/workflows/ci.yml](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/.github/workflows/ci.yml)),
 plus `docker compose config --quiet` and a full `docker build`. Clippy warnings fail the build.
 
 Run single binaries against the local stack:
@@ -70,7 +70,7 @@ Money paths (wallet calls, idempotency, rollbacks) need tests that pin the exact
 ## Migrations
 
 Migrations are plain SQL files in
-[migrations/](https://github.com/nekzabirov/gamehub/tree/main/migrations), numbered
+[migrations/](https://github.com/nekzabirov/Casino-Game-Aggregator/tree/main/migrations), numbered
 `NNNN_description.sql`, applied in order by the `migrate` binary and embedded into the binaries at
 compile time (`crates/store/build.rs` makes Cargo rebuild when the directory changes).
 
@@ -116,7 +116,7 @@ construction. See [Architecture](Architecture).
 
 ## Conventions
 
-From [AGENTS.md](https://github.com/nekzabirov/gamehub/blob/main/AGENTS.md):
+From [AGENTS.md](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/AGENTS.md):
 
 - Comments explain *why*, not *what*. Module docs (`//!`) carry the design reasoning; keep them
   accurate when behaviour changes. English only.
@@ -149,6 +149,6 @@ hostnames; tests use neutral values (`demo_operator`, `example.com`, `s3cret`).
 Keep each pull request focused, add tests for the behaviour you change, and complete the checklist
 in the pull request template: the three cargo checks pass, and `README.md` and `docs/wiki/` are
 updated or not affected. See
-[CONTRIBUTING.md](https://github.com/nekzabirov/gamehub/blob/main/CONTRIBUTING.md).
+[CONTRIBUTING.md](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/CONTRIBUTING.md).
 
 To add a vendor, see [Adding a Provider](Adding-a-Provider).

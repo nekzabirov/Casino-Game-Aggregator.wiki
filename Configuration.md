@@ -20,7 +20,7 @@ Operators are rows in `operators`. There is no admin API: everything below is ed
 | `HTTP_PORT` | `8080` | Port of the vendor webhook HTTP listener and of `/__health`. Bound on `0.0.0.0`. |
 | `METRICS_PORT` | `9464` | Port of the Prometheus `/metrics` listener. Bound on `0.0.0.0`. |
 | `DATABASE_MAX_CONNECTIONS` | `20` | Maximum Postgres pool size of one server process. Values that are not a positive integer fall back to the default. |
-| `CURRENCY_GRPC_URL` | unset | Optional. Full URL, with scheme, of an external gRPC service implementing `currency.v1` ([proto/currency/v1/currency.proto](https://github.com/nekzabirov/gamehub/blob/main/proto/currency/v1/currency.proto)). `https://` enables TLS. See [Unit scale](#unit-scale). |
+| `CURRENCY_GRPC_URL` | unset | Optional. Full URL, with scheme, of an external gRPC service implementing `currency.v1` ([proto/currency/v1/currency.proto](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/proto/currency/v1/currency.proto)). `https://` enables TLS. See [Unit scale](#unit-scale). |
 | `PROXY_BASE_DOMAIN` | unset | Optional. Enables the launch proxy for partners with `is_proxy = true`. See [Launch proxy](#launch-proxy). |
 | `S3_ENDPOINT` | empty | S3-compatible endpoint for catalog images. Empty means the regional AWS endpoint `https://s3.<region>.amazonaws.com`. |
 | `S3_REGION` | unset | Region of the bucket. |

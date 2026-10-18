@@ -1,4 +1,4 @@
-**gamehub**
+**Casino Game Aggregator**
 
 - [Home](Home)
 - [Getting Started](Getting-Started)

@@ -1,4 +1,4 @@
-# gamehub
+# Casino Game Aggregator
 
 **Open-source casino game aggregation hub in Rust - one gRPC API, many game providers.**
 
@@ -48,11 +48,11 @@ into the vendor's protocol.
 | [RTP](RTP) | The `rtp` job and what the figure means |
 
 The full design notes are in
-[ARCHITECTURE.md](https://github.com/nekzabirov/gamehub/blob/main/ARCHITECTURE.md); the error
-vocabulary is in [docs/ERRORS.md](https://github.com/nekzabirov/gamehub/blob/main/docs/ERRORS.md).
+[ARCHITECTURE.md](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/ARCHITECTURE.md); the error
+vocabulary is in [docs/ERRORS.md](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/docs/ERRORS.md).
 
 ## License
 
-Apache License 2.0. See [LICENSE](https://github.com/nekzabirov/gamehub/blob/main/LICENSE).
+Apache License 2.0. See [LICENSE](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/LICENSE).
 
 Used in production at [1638.cloud](https://1638.cloud).

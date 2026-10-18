@@ -5,7 +5,7 @@ as a one-off job before each rollout, and `sync` and `rtp` as scheduled jobs.
 
 ## The image
 
-Built by the [Dockerfile](https://github.com/nekzabirov/gamehub/blob/main/Dockerfile) in two
+Built by the [Dockerfile](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/Dockerfile) in two
 stages: `rust:1.88-slim-bookworm` with `protobuf-compiler` builds the release binaries
 (`cargo build --release --locked --bins`), and `debian:bookworm-slim` with `ca-certificates` runs
 them.
@@ -46,7 +46,7 @@ All environment variables are listed on [Configuration](Configuration).
    See [RTP](RTP).
 
 The schedules are deliberately not inside the binaries: changing one must not require a release.
-[docker-compose.yml](https://github.com/nekzabirov/gamehub/blob/main/docker-compose.yml) runs them
+[docker-compose.yml](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/docker-compose.yml) runs them
 as shell loops; in Kubernetes they are a Job and two CronJobs.
 
 ## Kubernetes notes

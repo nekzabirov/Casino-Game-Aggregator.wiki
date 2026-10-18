@@ -21,7 +21,7 @@ docker compose up --build
 ```
 
 The image is built once and shared by every service that runs a hub binary
-([docker-compose.yml](https://github.com/nekzabirov/gamehub/blob/main/docker-compose.yml)):
+([docker-compose.yml](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/docker-compose.yml)):
 
 | Service | What it does |
 |---|---|
@@ -171,7 +171,7 @@ the `x-error-code` trailer; `grpcurl -v` prints it. See [API](API#errors).
 
 ## Run the fake operator wallet
 
-[`crates/app/examples/fake_operator.rs`](https://github.com/nekzabirov/gamehub/blob/main/crates/app/examples/fake_operator.rs)
+[`crates/app/examples/fake_operator.rs`](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/app/examples/fake_operator.rs)
 is a test double of an operator: it implements `WebhookService`, checks the
 `x-operator-id` / `x-operator-key` pair, keeps balances in memory (every player starts with 100
 units of the default scale), is idempotent by the leg `id` and refuses with `x-error-code`.

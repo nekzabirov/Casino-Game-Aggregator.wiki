@@ -6,9 +6,9 @@ another `partners` row with the same `integration` (see [Configuration](Configur
 
 The steps below add a hypothetical casino vendor "Acme" with integration string `ACME`. Use an
 existing crate as a reference while you write yours:
-[gambutsoft](https://github.com/nekzabirov/gamehub/tree/main/crates/partners/gambutsoft) is a
+[gambutsoft](https://github.com/nekzabirov/Casino-Game-Aggregator/tree/main/crates/partners/gambutsoft) is a
 compact example of a signed JSON webhook, and
-[tech01sport](https://github.com/nekzabirov/gamehub/tree/main/crates/partners/tech01sport) of a
+[tech01sport](https://github.com/nekzabirov/Casino-Game-Aggregator/tree/main/crates/partners/tech01sport) of a
 sportsbook.
 
 ## 1. Create the crate
@@ -47,7 +47,7 @@ serde_json.workspace = true
 ## 2. Implement `Partner`
 
 The trait lives in
-[crates/partner-sdk/src/lib.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/partner-sdk/src/lib.rs):
+[crates/partner-sdk/src/lib.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/partner-sdk/src/lib.rs):
 
 ```rust
 #[async_trait]
@@ -208,7 +208,7 @@ headers and the raw body are all in `WebhookRequest`.
 A vendor without callbacks keeps the default `parse_webhook`, which refuses everything.
 
 For a **sportsbook** vendor, implement `SportbookPartner`
-([crates/partner-sdk/src/sportbook.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/partner-sdk/src/sportbook.rs))
+([crates/partner-sdk/src/sportbook.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/partner-sdk/src/sportbook.rs))
 instead: `integration`, `init` (guest SDK data), `open` (player SDK data), `parse_webhook` into a
 `SportbookCall` (`Ping`, `ExchangeToken`, `Balance`, `Stake`, `Confirm`, `Settle`, `Rollback`),
 `render_webhook`, and optionally `create_freebet`. Its `partner()` returns
@@ -217,7 +217,7 @@ instead: `integration`, `init` (guest SDK data), `open` (player SDK data), `pars
 ## 4. Register the crate
 
 **Workspace** - in the root
-[Cargo.toml](https://github.com/nekzabirov/gamehub/blob/main/Cargo.toml), add the member and the
+[Cargo.toml](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/Cargo.toml), add the member and the
 workspace dependency:
 
 ```toml
@@ -232,7 +232,7 @@ gamehub-partner-acme = { path = "crates/partners/acme" }
 ```
 
 **Registry** - in
-[crates/partners/registry/Cargo.toml](https://github.com/nekzabirov/gamehub/blob/main/crates/partners/registry/Cargo.toml),
+[crates/partners/registry/Cargo.toml](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/partners/registry/Cargo.toml),
 add an optional dependency and a feature, and list the feature in `default`:
 
 ```toml
@@ -245,7 +245,7 @@ acme = ["dep:gamehub-partner-acme"]
 ```
 
 and push it in `PartnerRegistry::new`
-([crates/partners/registry/src/lib.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/partners/registry/src/lib.rs)):
+([crates/partners/registry/src/lib.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/partners/registry/src/lib.rs)):
 
 ```rust
 #[cfg(feature = "acme")]

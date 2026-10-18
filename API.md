@@ -4,9 +4,9 @@ The hub exposes three gRPC services on the gRPC port (default `9090`) and an HTT
 HTTP port (default `8080`). It also **calls** one gRPC service that the operator implements.
 
 Proto files:
-[gateway.proto](https://github.com/nekzabirov/gamehub/blob/main/proto/gamehub/v1/gateway.proto),
-[catalog.proto](https://github.com/nekzabirov/gamehub/blob/main/proto/gamehub/v1/catalog.proto),
-[webhook.proto](https://github.com/nekzabirov/gamehub/blob/main/proto/gamehub/v1/webhook.proto).
+[gateway.proto](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/proto/gamehub/v1/gateway.proto),
+[catalog.proto](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/proto/gamehub/v1/catalog.proto),
+[webhook.proto](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/proto/gamehub/v1/webhook.proto).
 All three are in package `gamehub.v1`.
 
 The gRPC server is plaintext HTTP/2 and does not enable server reflection; give clients the proto
@@ -111,7 +111,7 @@ sent in the trailers. The status alone is not enough: several different reasons 
 
 Vendor messages never leave the hub: they go to the log, and the operator sees a neutral text.
 The complete vocabulary, including the codes the operator's wallet answers with, is in
-[docs/ERRORS.md](https://github.com/nekzabirov/gamehub/blob/main/docs/ERRORS.md).
+[docs/ERRORS.md](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/docs/ERRORS.md).
 
 Each operator call has a 60-second ceiling, and the server sends HTTP/2 keepalive pings every
 30 seconds (10-second timeout) on idle connections.
@@ -136,7 +136,7 @@ The operator must be idempotent by the leg `id`, answer the balance after each m
 refusals in `x-error-code` (`INSUFFICIENT_FUNDS`, `LIMIT_EXCEEDED`, `PLAYER_BLOCKED`, ...). `INTERNAL`
 means "unknown outcome" and must never be used for a refusal on the merits. The full contract is on
 [Operator Integration](Operator-Integration); a runnable reference double is
-[fake_operator.rs](https://github.com/nekzabirov/gamehub/blob/main/crates/app/examples/fake_operator.rs).
+[fake_operator.rs](https://github.com/nekzabirov/Casino-Game-Aggregator/blob/main/crates/app/examples/fake_operator.rs).
 
 ## HTTP surface
 
